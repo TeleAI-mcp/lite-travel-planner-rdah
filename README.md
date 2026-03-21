@@ -1,2 +1,3 @@
-# lite-travel-planner-rdah
-Automated issue comment bot repository
+# Lite Travel Planner Rdah
+
+Automated issue comment bot repository.
